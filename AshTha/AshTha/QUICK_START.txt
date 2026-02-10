@@ -1,0 +1,45 @@
+🚀 QUICK START - Our Love Journey AshTha 💕
+
+=== 3 SIMPLE STEPS ===
+
+1. INSTALL XAMPP
+   - Download: https://www.apachefriends.org/download.html
+   - Install it (keep clicking Next)
+   - Open XAMPP Control Panel
+   - Start Apache and MySQL
+
+2. SETUP DATABASE
+   - Open browser: http://localhost/phpmyadmin
+   - Click "New" → Database name: ashtha_love → Create
+   - Click "Import" → Choose file: db/ashtha_love.sql → Go
+
+3. COPY FILES
+   - Copy this entire folder to: C:\xampp\htdocs\
+   - Open browser: http://localhost/our-love-journey-ashtha/
+   - DONE! 🎉
+
+=== ADMIN LOGIN ===
+URL: http://localhost/our-love-journey-ashtha/admin/login.php
+Username: admin
+Password: ashtha2026
+
+⚠️ CHANGE PASSWORD AFTER FIRST LOGIN!
+
+=== ADD YOUR PHOTOS ===
+1. Login to admin panel
+2. Click "Manage Photos"
+3. Upload your photos with captions
+
+=== ADD BACKGROUND MUSIC ===
+Copy your romantic song (MP3) to: assets/music/romantic.mp3
+
+=== NEED DETAILED HELP? ===
+Read: SETUP_GUIDE.md
+
+=== HOSTING ONLINE (FREE) ===
+- InfinityFree: https://infinityfree.net/
+- 000webhost: https://www.000webhost.com/
+
+Full instructions in SETUP_GUIDE.md
+
+💝 ENJOY CREATING THIS BEAUTIFUL SURPRISE! 💝

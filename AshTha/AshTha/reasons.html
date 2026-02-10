@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why I Love You - AshTha 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=3.0">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">❤️ AshTha</div>
+        <ul class="nav-links">
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="story.html">📖 Our Story</a></li>
+            <li><a href="gallery.php">🖼️ Memories</a></li>
+            <li><a href="reasons.html" class="active">❤️ Why I Love You</a></li>
+            <li><a href="letters.html">✉️ Love Letters</a></li>
+            <li><a href="anniversary.html">🎉 Anniversary</a></li>
+            <li><a href="future.html">🌈 Our Future</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-header">
+        <div class="heart-icon">💌</div>
+        <h1>Why I Love You</h1>
+        <p>Click each card to reveal a reason why my heart chose you. (There are infinite reasons, but here are some favorites)</p>
+    </div>
+
+    <div class="reasons-container" id="reasonsContainer">
+        <!-- Reasons will be loaded dynamically -->
+    </div>
+
+    <script src="assets/js/love.js"></script>
+    <script>
+        const reasons = [
+            "I love your smile that lights up my world",
+            "I love your voice that soothes my soul",
+            "I love the way you understand me without words",
+            "I love your kindness and compassion",
+            "I love how you make me laugh even on bad days",
+            "I love your beautiful eyes I could get lost in",
+            "I love the way you care for others",
+            "I love your strength when facing challenges",
+            "I love how you believe in me",
+            "I love your gentle touch that calms me",
+            "I love your infectious laughter",
+            "I love how you make ordinary moments special",
+            "I love your warm hugs that feel like home",
+            "I love the way you listen to me",
+            "I love your beautiful heart",
+            "I love how you inspire me to be better",
+            "I love your cute habits",
+            "I love the way you say my name",
+            "I love how you understand my silence",
+            "I love every moment we spend together"
+        ];
+
+        const container = document.getElementById('reasonsContainer');
+        reasons.forEach((reason, index) => {
+            const card = document.createElement('div');
+            card.className = 'reason-flip-card';
+            card.innerHTML = `
+                <div class="reason-flip-inner">
+                    <div class="reason-flip-front">
+                        <div class="reason-heart-icon">❤️</div>
+                        <div class="reason-number">Reason #${index + 1}</div>
+                        <div class="click-hint">Click to reveal 💕</div>
+                    </div>
+                    <div class="reason-flip-back">
+                        <div class="reason-text">${reason}</div>
+                    </div>
+                </div>
+            `;
+            
+            card.addEventListener('click', function() {
+                this.classList.toggle('flipped');
+                if (this.classList.contains('flipped')) {
+                    createHeartExplosion(this);
+                }
+            });
+            
+            container.appendChild(card);
+        });
+    </script>
+</body>
+</html>

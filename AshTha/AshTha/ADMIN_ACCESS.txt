@@ -1,0 +1,99 @@
+═══════════════════════════════════════════════════════════════
+🔐 ADMIN PANEL ACCESS - KEEP THIS SECRET!
+═══════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANT: The admin link has been removed from the navigation
+   bar for security. Only you can access it by typing the URL directly.
+
+═══════════════════════════════════════════════════════════════
+📍 ADMIN PANEL URL
+═══════════════════════════════════════════════════════════════
+
+Local (Development):
+http://localhost/AshTha/admin/login.php
+
+Online (After Hosting):
+https://yourwebsite.com/admin/login.php
+
+═══════════════════════════════════════════════════════════════
+🔑 LOGIN CREDENTIALS
+═══════════════════════════════════════════════════════════════
+
+Username: admin
+Password: ashtha2026
+
+⚠️ CHANGE THE PASSWORD IMMEDIATELY AFTER FIRST LOGIN!
+
+═══════════════════════════════════════════════════════════════
+📱 HOW TO ACCESS
+═══════════════════════════════════════════════════════════════
+
+1. Open your browser
+2. Type the admin URL directly in the address bar
+3. Press Enter
+4. Login with credentials above
+5. You'll see the admin dashboard
+
+═══════════════════════════════════════════════════════════════
+🔒 SECURITY FEATURES
+═══════════════════════════════════════════════════════════════
+
+✅ No visible link on the website
+✅ Hidden from visitors
+✅ Password protected
+✅ Session-based authentication
+✅ Only accessible via direct URL
+
+═══════════════════════════════════════════════════════════════
+💡 TIPS
+═══════════════════════════════════════════════════════════════
+
+1. Bookmark the admin URL for easy access
+2. Don't share the admin URL with anyone
+3. Change the default password
+4. Logout when done
+5. Clear browser history if using shared computer
+
+═══════════════════════════════════════════════════════════════
+📝 ADMIN PANEL FEATURES
+═══════════════════════════════════════════════════════════════
+
+From the admin panel you can:
+
+✅ Upload and manage photos
+✅ Add love reasons
+✅ Create timeline events
+✅ Write love letters
+✅ Update site settings
+✅ Delete content
+
+═══════════════════════════════════════════════════════════════
+🎯 QUICK ACCESS LINKS
+═══════════════════════════════════════════════════════════════
+
+Dashboard:
+http://localhost/AshTha/admin/dashboard.php
+
+Manage Photos:
+http://localhost/AshTha/admin/add-photos.php
+
+Manage Reasons:
+http://localhost/AshTha/admin/add-reasons.php
+
+Edit Story:
+http://localhost/AshTha/admin/edit-story.php
+
+Manage Letters:
+http://localhost/AshTha/admin/edit-letters.php
+
+Settings:
+http://localhost/AshTha/admin/settings.php
+
+═══════════════════════════════════════════════════════════════
+⚠️ KEEP THIS FILE SAFE AND PRIVATE!
+═══════════════════════════════════════════════════════════════
+
+This file contains sensitive information. Do not share it with
+anyone or upload it to public repositories.
+
+═══════════════════════════════════════════════════════════════

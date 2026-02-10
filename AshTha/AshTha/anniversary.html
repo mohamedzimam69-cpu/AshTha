@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary - AshTha 💕</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=5.0">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="anniversary-page">
+    <nav class="navbar">
+        <div class="logo">❤️ AshTha</div>
+        <ul class="nav-links">
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="story.html">📖 Our Story</a></li>
+            <li><a href="gallery.php">🖼️ Memories</a></li>
+            <li><a href="reasons.html">❤️ Why I Love You</a></li>
+            <li><a href="letters.html">✉️ Love Letters</a></li>
+            <li><a href="anniversary.html" class="active">🎉 Anniversary</a></li>
+            <li><a href="future.html">🌈 Our Future</a></li>
+        </ul>
+    </nav>
+
+    <div class="anniversary-container">
+        <div class="countdown-section" id="countdownSection">
+            <h2>Counting Down to Our Special Day</h2>
+            <div class="countdown" id="countdown"></div>
+        </div>
+
+        <div class="celebration-section" id="celebrationSection" style="display: none;">
+            <div class="confetti-container" id="confettiContainer"></div>
+            
+            <div class="anniversary-card">
+                <div class="heart-icon-big">💕</div>
+                <h1 class="glow-text">Happy 4 Years of Love,<br>AshTha 🧡</h1>
+                
+                <div class="anniversary-quote">
+                    <p>Four years ago, fate brought us together. Since then, every day has been a gift. You are my sunshine, my anchor, my forever. Here's to countless more years of love, laughter, and adventures together.</p>
+                </div>
+                
+                <div class="love-declaration">
+                    <p>I love you more than words can say 💖</p>
+                </div>
+                
+                <button class="love-button" onclick="triggerHeartRain()">❤️ I Love You ❤️</button>
+            </div>
+
+            <div class="journey-numbers">
+                <h2 class="section-title">Our Journey in Numbers ✨</h2>
+                <div class="numbers-grid">
+                    <div class="number-card">
+                        <div class="number">4</div>
+                        <div class="number-label">Beautiful Years</div>
+                    </div>
+                    <div class="number-card">
+                        <div class="number">1460+</div>
+                        <div class="number-label">Days Together</div>
+                    </div>
+                    <div class="number-card">
+                        <div class="number">∞</div>
+                        <div class="number-label">I Love Yous</div>
+                    </div>
+                    <div class="number-card">
+                        <div class="number">1</div>
+                        <div class="number-label">Forever</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/love.js?v=3.0"></script>
+    <script>
+        // Set to a past date so celebration shows immediately for testing
+        const anniversaryDate = new Date('2024-01-01T00:00:00').getTime();
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = anniversaryDate - now;
+
+            if (distance < 0) {
+                document.getElementById('countdownSection').style.display = 'none';
+                document.getElementById('celebrationSection').style.display = 'block';
+                // Don't auto-trigger confetti - only on button click
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('countdown').innerHTML = `
+                <div class="time-unit"><span>${days}</span><br>Days</div>
+                <div class="time-unit"><span>${hours}</span><br>Hours</div>
+                <div class="time-unit"><span>${minutes}</span><br>Minutes</div>
+                <div class="time-unit"><span>${seconds}</span><br>Seconds</div>
+            `;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+</body>
+</html>
